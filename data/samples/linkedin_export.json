@@ -1,0 +1,18 @@
+[
+  {
+    "source_url": "https://linkedin.com/in/sanjaymestha",
+    "full_name": "Sanjay Mestha",
+    "headline": "Aspiring Cloud Engineer | MERN Stack Developer | BCA Graduate",
+    "location_text": "Bangalore, Karnataka, India",
+    "about": "Recent BCA graduate with a specialization in Cloud Computing from Nitte Institute of Professional Education, Mangalore. Passionate about cloud infrastructure, full-stack development and IoT.",
+    "skills_listed": ["AWS", "MERN Stack", "Docker", "Terraform", "Linux", "Python"]
+  },
+  {
+    "source_url": "https://linkedin.com/in/aditirao",
+    "full_name": "Aditi Rao",
+    "headline": "Software Engineer @ Zephyr Technologies",
+    "location_text": "Pune, India",
+    "about": "Backend engineer working on Java/Spring microservices.",
+    "skills_listed": ["Java", "Spring Boot", "Kafka"]
+  }
+]

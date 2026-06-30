@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "name": "Sanjay Mestha",
+      "email": "sanjay.mestha@example.com",
+      "phone": "+91 98765 43210",
+      "headline": "Cloud & Full Stack Engineer | MERN, AWS",
+      "skills": ["MERN", "AWS", "Docker", "Node.js", "React"],
+      "experience": [
+        {
+          "company": "Dlithe Consultancy Services",
+          "title": "Full Stack Development Intern",
+          "start": "2025-06",
+          "end": "2025-08"
+        }
+      ],
+      "education": [
+        {
+          "institution": "Nitte Institute of Professional Education",
+          "degree": "BCA - Cloud Computing",
+          "start": "2022-08",
+          "end": "2025-05"
+        }
+      ]
+    },
+    {
+      "name": "Aditi Rao",
+      "email": "",
+      "phone": "09988776655",
+      "headline": "Software Engineer at Zephyr",
+      "skills": ["Java", "Spring", "SQL"],
+      "experience": [],
+      "education": []
+    }
+  ]
+}

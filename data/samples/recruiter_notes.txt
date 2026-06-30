@@ -1,0 +1,14 @@
+Candidate: Sanjay Mestha
+Contact: sanjay.mestha@example.com / 9876543210
+Spoke with Sanjay on call. Recent BCA grad from Mangalore, specialization in cloud computing.
+Did a 2 month unpaid internship at Dlithe Consultancy Services (Bangalore) working on MERN stack
+(MongoDB, Express, React, Node). Strong interest in AWS - studying for AWS Certified Cloud Developer,
+currently in progress. Also built a personal IoT project called VisionDoor using Raspberry Pi and
+ESP32, with face recognition. Comfortable with js, react, mongodb, AWS EC2, S3, Lambda. Based out of
+Bangalore for job hunting, originally from Mangalore, Karnataka. Github: github.com/SANJAYMESTHA
+
+---
+
+Candidate: Rohan Pillai
+Contact: rohan.pillai@example.com, phone not provided in this note
+3 yrs experience as a Cloud Engineer. Knows Terraform, Azure, Kubernetes. Currently based in Chennai.

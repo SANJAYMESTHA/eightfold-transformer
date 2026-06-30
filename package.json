@@ -1,0 +1,13 @@
+{
+  "name": "eightfold-candidate-transformer",
+  "version": "1.0.0",
+  "description": "Multi-source candidate data transformer - merges CSV/ATS JSON/recruiter notes/LinkedIn data into one canonical, schema-validated profile per candidate, with a runtime-configurable output projection.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js --dir data/samples",
+    "start:custom": "node src/index.js --dir data/samples --config config/custom_example.json",
+    "test": "node tests/pipeline.test.js"
+  },
+  "author": "Sanjay Mestha",
+  "license": "ISC"
+}
